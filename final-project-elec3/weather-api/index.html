@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Weather</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main class="app">
+			<section class="card">
+				<header class="card__header">
+					<h1 class="title">Weather</h1>
+					<div class="header-actions">
+						<label class="toggle">
+							<input type="checkbox" id="themeToggle" />
+							<span>Dark</span>
+						</label>
+					</div>
+				</header>
+
+				<form id="weatherForm" class="controls" autocomplete="off">
+					<input id="city" type="text" placeholder="Enter city e.g. London" required />
+					<select id="units" aria-label="Units">
+						<option value="metric" selected>Metric (°C)</option>
+						<option value="imperial">Imperial (°F)</option>
+					</select>
+					<button type="submit" class="btn btn--primary">Get Weather</button>
+				</form>
+
+				<section id="result" class="result" aria-live="polite" aria-atomic="true">
+					<p class="hint">Search a city to see current weather.</p>
+				</section>
+			</section>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+	</html>

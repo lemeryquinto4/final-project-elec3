@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cat Facts - Daily Cat Facts 🐱</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<header>
+			<h1>🐱 Cat Facts</h1>
+			<p class="subtitle">Daily interesting facts about cats!</p>
+			<div class="pill-row">
+				<span class="pill pill-primary">Live API</span>
+				<span class="pill pill-ghost">Fallback ready</span>
+				<span class="pill pill-accent">No sign-up</span>
+			</div>
+		</header>
+
+		<main>
+			<div class="fact-container">
+				<div id="loading" class="loading">Loading cat fact...</div>
+				<div id="fact-display" class="fact-display"></div>
+			</div>
+
+			<div class="controls">
+				<button id="get-fact-btn" class="btn btn-primary">Get Random Fact</button>
+				<button id="get-multiple-btn" class="btn btn-secondary">Get 5 Facts</button>
+			</div>
+			<p class="helper">Grab a fresh fact or batch five at a time, then keep scrolling with Load More.</p>
+
+			<div id="multiple-facts" class="multiple-facts"></div>
+
+			<div class="load-more" id="load-more-wrapper">
+				<button id="load-more-btn" class="btn btn-ghost" style="display: none;">Load More</button>
+			</div>
+		</main>
+
+		<footer>
+			<p>Powered by <a href="https://catfact.ninja/" target="_blank">catfact.ninja</a></p>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
